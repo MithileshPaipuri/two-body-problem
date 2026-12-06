@@ -2,7 +2,7 @@
 
 ## Two-body animation
 
-![Two-body animation](Animations/two_body_simulation.gif)
+![Two-body animation](Animation/two_body_simulation.gif)
 
 ## Aim
 
