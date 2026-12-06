@@ -1,0 +1,4 @@
+numpy
+matplotlib
+jupyterlab(or jupyter notebook)
+pillow
