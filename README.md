@@ -2,6 +2,8 @@
 
 ## Two-body animation
 
+![Two-body animation](animations/two_body_simulation.gif)
+
 ## Aim
 
 I solved a classical Newtonian two-body gravitational problem numerically in Python with three different methods (Euler, leapfrog and fourth-order Runge-Kutta) and compared each one with the exact analytical Kepler orbit. I checked how well each method conserves energy and angular momentum, how the errors change with the time step, and how they behave over long simulations up to 1000 orbits. The project is implemented using Python, NumPy, and Matplotlib in Jupyter Notebook.
@@ -195,14 +197,14 @@ The project examines the different numerical properties of the three integration
 - Motion is in 2D only.
 - Only one orbit (e = 0.5) was studied, and only one set of masses. Other eccentricities may behave differently.
   
-Next steps
+## Next steps
 
 - Extend to an N-body simulator with leapfrog (3 or 4 bodies with different masses)
 - Add a symplectic higher-order method and compare it with RK4 and leapfrog
 - Use other eccentricities and a longer run at larger time steps to test where RK4 and leapfrog cross over
 - A 3D version
 
-How to run
+## How to run
 1. **Install Python and Jupyter Notebook or JupyterLab.**
 2. **Install the required libraries:**
 3. **pip install numpy matplotlib jupyter**
